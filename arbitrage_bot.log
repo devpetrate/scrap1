@@ -1,0 +1,1231 @@
+2025-11-29 11:24:31,978 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 11:24:31,978 - __main__ - INFO - Will run for 300 seconds with 5s intervals
+2025-11-29 11:24:33,011 - src.web3_provider - INFO - Connected to mainnet at block 23903704
+2025-11-29 11:24:33,012 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 11:24:33,012 - src.bot - INFO - Scanning 6 token pairs every 5s
+2025-11-29 11:24:34,246 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:34,252 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:34,668 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:34,674 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:35,061 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:35,091 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:35,091 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:24:35,092 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:24:35,476 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:35,508 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:35,882 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:35,923 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:36,331 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:36,332 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:36,332 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:24:36,333 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:24:36,333 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:24:36,520 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:24:36,521 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:24:36,521 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:24:36,521 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:24:36,522 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:24:36,522 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:24:36,522 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:24:36,695 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:24:36,695 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:24:36,695 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:24:36,695 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:24:36,695 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:24:36,696 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:24:36,696 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:24:42,074 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:42,078 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:42,428 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:42,431 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:42,793 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:42,845 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:42,846 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:24:42,846 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:24:43,271 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:43,279 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:43,625 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:43,660 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:44,032 - src.price_fetcher - ERROR - Error getting price from uniswap_v3: execution reverted
+2025-11-29 11:24:44,032 - src.price_fetcher - ERROR - Error getting price from pancakeswap: execution reverted
+2025-11-29 11:24:44,033 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:24:44,033 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:24:44,033 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:24:44,185 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:24:44,186 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:24:44,186 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:24:44,186 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:24:44,186 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:24:44,186 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:24:44,186 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:24:44,350 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:24:44,351 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:24:44,351 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:24:44,351 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:24:44,351 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:24:44,351 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:24:44,352 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:24:46,174 - src.bot - INFO - Arbitrage bot stopped. Found 4 opportunities total
+2025-11-29 11:24:46,175 - src.bot - INFO - Arbitrage bot stopped. Found 4 opportunities total
+2025-11-29 11:42:01,050 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 11:42:01,051 - __main__ - INFO - Will run for 300 seconds with 5s intervals
+2025-11-29 11:42:02,042 - src.web3_provider - INFO - Connected to mainnet at block 23903792
+2025-11-29 11:42:02,043 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 11:42:02,044 - src.bot - INFO - Scanning 5 token pairs every 5s
+2025-11-29 11:42:03,845 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:42:03,845 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:04,599 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:42:04,599 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:04,599 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:42:04,771 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-29 11:42:04,771 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:42:04,772 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:42:04,772 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:04,772 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:04,773 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:04,773 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:04,773 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:42:04,951 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-29 11:42:04,952 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:42:04,952 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:42:04,952 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:04,953 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:04,953 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:04,954 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:04,954 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:42:11,052 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:42:11,052 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:12,141 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:42:12,141 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:12,142 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:42:12,299 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-29 11:42:12,299 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:42:12,299 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:42:12,299 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:12,299 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:12,300 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:12,300 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:12,300 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:42:12,452 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-29 11:42:12,452 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:42:12,453 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:42:12,453 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:12,453 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:12,454 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:12,454 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:12,454 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:42:18,511 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:42:18,512 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:19,199 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:42:19,199 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:19,200 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:42:19,370 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-29 11:42:19,371 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:42:19,371 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:42:19,372 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:19,372 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:19,373 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:19,374 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:19,374 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:42:19,534 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-29 11:42:19,535 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:42:19,536 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:42:19,536 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:19,537 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:19,537 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:19,538 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:19,538 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:42:25,570 - src.arbitrage_detector - INFO - Arbitrage found: 113.73%
+2025-11-29 11:42:25,571 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:26,246 - src.arbitrage_detector - INFO - Arbitrage found: 118.40%
+2025-11-29 11:42:26,247 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 11:42:26,247 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-29 11:42:26,417 - src.bot - INFO - ARBITRAGE OPPORTUNITY #7
+2025-11-29 11:42:26,418 - src.bot - INFO -    Pair: USDT/USDC
+2025-11-29 11:42:26,418 - src.bot - INFO -    Profit: 113.73%
+2025-11-29 11:42:26,419 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:26,419 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:26,419 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:26,420 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:26,420 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 113.73% profit
+2025-11-29 11:42:26,583 - src.bot - INFO - ARBITRAGE OPPORTUNITY #8
+2025-11-29 11:42:26,584 - src.bot - INFO -    Pair: USDC/DAI
+2025-11-29 11:42:26,584 - src.bot - INFO -    Profit: 118.40%
+2025-11-29 11:42:26,584 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 11:42:26,585 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 11:42:26,585 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 11:42:26,586 - src.bot - INFO - --------------------------------------------------
+2025-11-29 11:42:26,586 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 118.40% profit
+2025-11-29 11:42:30,717 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-11-29 11:42:30,717 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-11-29 11:47:52,378 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 11:47:52,379 - __main__ - INFO - Will run for 300 seconds with 5s intervals
+2025-11-29 11:47:53,354 - src.web3_provider - INFO - Connected to mainnet at block 23903821
+2025-11-29 11:47:53,355 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 11:47:53,355 - src.bot - INFO - Scanning 3 token pairs every 5s
+2025-11-29 11:52:33,685 - src.bot - INFO - Arbitrage bot stopped. Found 0 opportunities total
+2025-11-29 11:52:33,685 - src.bot - INFO - Arbitrage bot stopped. Found 0 opportunities total
+2025-11-29 13:14:30,002 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 13:14:30,004 - __main__ - INFO - Will run for 300 seconds with 5s intervals
+2025-11-29 13:14:31,042 - src.web3_provider - INFO - Connected to mainnet at block 23904252
+2025-11-29 13:14:31,042 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 13:14:31,043 - src.bot - INFO - Scanning 9 token pairs every 5s
+2025-11-29 13:14:32,172 - src.arbitrage_detector - INFO - Arbitrage found: 0.90%
+2025-11-29 13:14:32,172 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:14:32,968 - src.arbitrage_detector - INFO - Arbitrage found: 2.30%
+2025-11-29 13:14:32,969 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:33,360 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:14:33,360 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:14:34,487 - src.arbitrage_detector - INFO - Arbitrage found: 68391.71%
+2025-11-29 13:14:34,487 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:34,880 - src.scanner - INFO - Found 4 arbitrage opportunities
+2025-11-29 13:14:35,051 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-29 13:14:35,051 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:14:35,052 - src.bot - INFO -    Profit: 0.90%
+2025-11-29 13:14:35,052 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:14:35,052 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:35,053 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:35,053 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:35,216 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-29 13:14:35,216 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:14:35,217 - src.bot - INFO -    Profit: 2.30%
+2025-11-29 13:14:35,217 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:35,217 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:35,217 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:35,218 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:35,218 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.30% profit
+2025-11-29 13:14:35,376 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-29 13:14:35,377 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:14:35,378 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:14:35,378 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:14:35,378 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:35,379 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:35,379 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:35,541 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-29 13:14:35,541 - src.bot - INFO -    Pair: LINK/UNI
+2025-11-29 13:14:35,542 - src.bot - INFO -    Profit: 68391.71%
+2025-11-29 13:14:35,542 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:35,542 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:35,542 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:35,543 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:35,543 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 68391.71% profit
+2025-11-29 13:14:40,912 - src.arbitrage_detector - INFO - Arbitrage found: 0.90%
+2025-11-29 13:14:40,912 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:14:41,639 - src.arbitrage_detector - INFO - Arbitrage found: 2.30%
+2025-11-29 13:14:41,640 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:42,022 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:14:42,023 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:14:43,456 - src.arbitrage_detector - INFO - Arbitrage found: 68391.71%
+2025-11-29 13:14:43,457 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:44,059 - src.scanner - INFO - Found 4 arbitrage opportunities
+2025-11-29 13:14:44,223 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-29 13:14:44,223 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:14:44,224 - src.bot - INFO -    Profit: 0.90%
+2025-11-29 13:14:44,224 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:14:44,224 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:44,224 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:44,224 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:44,387 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-29 13:14:44,387 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:14:44,387 - src.bot - INFO -    Profit: 2.30%
+2025-11-29 13:14:44,388 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:44,388 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:44,388 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:44,389 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:44,389 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.30% profit
+2025-11-29 13:14:44,554 - src.bot - INFO - ARBITRAGE OPPORTUNITY #7
+2025-11-29 13:14:44,555 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:14:44,555 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:14:44,555 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:14:44,556 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:44,556 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:44,556 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:44,714 - src.bot - INFO - ARBITRAGE OPPORTUNITY #8
+2025-11-29 13:14:44,714 - src.bot - INFO -    Pair: LINK/UNI
+2025-11-29 13:14:44,715 - src.bot - INFO -    Profit: 68391.71%
+2025-11-29 13:14:44,715 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:44,715 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:44,715 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:44,716 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:44,716 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 68391.71% profit
+2025-11-29 13:14:50,083 - src.arbitrage_detector - INFO - Arbitrage found: 0.90%
+2025-11-29 13:14:50,083 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:14:50,789 - src.arbitrage_detector - INFO - Arbitrage found: 2.30%
+2025-11-29 13:14:50,789 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:51,142 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:14:51,143 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:14:52,233 - src.arbitrage_detector - INFO - Arbitrage found: 68391.71%
+2025-11-29 13:14:52,234 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:14:52,611 - src.scanner - INFO - Found 4 arbitrage opportunities
+2025-11-29 13:14:52,772 - src.bot - INFO - ARBITRAGE OPPORTUNITY #9
+2025-11-29 13:14:52,773 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:14:52,773 - src.bot - INFO -    Profit: 0.90%
+2025-11-29 13:14:52,773 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:14:52,774 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:52,775 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:52,775 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:52,935 - src.bot - INFO - ARBITRAGE OPPORTUNITY #10
+2025-11-29 13:14:52,936 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:14:52,936 - src.bot - INFO -    Profit: 2.30%
+2025-11-29 13:14:52,937 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:52,937 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:52,937 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:52,938 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:52,938 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.30% profit
+2025-11-29 13:14:53,091 - src.bot - INFO - ARBITRAGE OPPORTUNITY #11
+2025-11-29 13:14:53,092 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:14:53,093 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:14:53,093 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:14:53,094 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:14:53,095 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:53,095 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:53,255 - src.bot - INFO - ARBITRAGE OPPORTUNITY #12
+2025-11-29 13:14:53,256 - src.bot - INFO -    Pair: LINK/UNI
+2025-11-29 13:14:53,256 - src.bot - INFO -    Profit: 68391.71%
+2025-11-29 13:14:53,256 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:14:53,257 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:14:53,257 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:14:53,258 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:14:53,258 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 68391.71% profit
+2025-11-29 13:14:54,261 - src.bot - INFO - Arbitrage bot stopped. Found 12 opportunities total
+2025-11-29 13:14:54,261 - src.bot - INFO - Arbitrage bot stopped. Found 12 opportunities total
+2025-11-29 13:16:16,984 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 13:16:16,985 - __main__ - INFO - Will run for 300 seconds with 30s intervals
+2025-11-29 13:16:17,899 - src.web3_provider - INFO - Connected to mainnet at block 23904261
+2025-11-29 13:16:17,899 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 13:16:17,900 - src.bot - INFO - Scanning 9 token pairs every 30s
+2025-11-29 13:16:19,024 - src.arbitrage_detector - INFO - Arbitrage found: 0.90%
+2025-11-29 13:16:19,025 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:16:19,756 - src.arbitrage_detector - INFO - Arbitrage found: 2.32%
+2025-11-29 13:16:19,756 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:16:20,103 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:16:20,104 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:16:21,164 - src.arbitrage_detector - INFO - Arbitrage found: 68391.71%
+2025-11-29 13:16:21,164 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:16:21,535 - src.scanner - INFO - Found 4 arbitrage opportunities
+2025-11-29 13:16:21,702 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-29 13:16:21,702 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:16:21,702 - src.bot - INFO -    Profit: 0.90%
+2025-11-29 13:16:21,702 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:16:21,703 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:16:21,703 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:16:21,703 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:21,865 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-29 13:16:21,866 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:16:21,866 - src.bot - INFO -    Profit: 2.32%
+2025-11-29 13:16:21,866 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:16:21,866 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:16:21,866 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:16:21,867 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:21,867 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.32% profit
+2025-11-29 13:16:22,029 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-29 13:16:22,030 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:16:22,030 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:16:22,031 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:16:22,031 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:16:22,031 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:16:22,032 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:22,190 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-29 13:16:22,191 - src.bot - INFO -    Pair: LINK/UNI
+2025-11-29 13:16:22,191 - src.bot - INFO -    Profit: 68391.71%
+2025-11-29 13:16:22,191 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:16:22,191 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:16:22,192 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:16:22,192 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:22,192 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 68391.71% profit
+2025-11-29 13:16:52,589 - src.arbitrage_detector - INFO - Arbitrage found: 0.90%
+2025-11-29 13:16:52,590 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:16:53,396 - src.arbitrage_detector - INFO - Arbitrage found: 2.32%
+2025-11-29 13:16:53,398 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:16:53,784 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:16:53,786 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:16:55,024 - src.arbitrage_detector - INFO - Arbitrage found: 68391.71%
+2025-11-29 13:16:55,024 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:16:55,489 - src.scanner - INFO - Found 4 arbitrage opportunities
+2025-11-29 13:16:55,644 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-29 13:16:55,645 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:16:55,645 - src.bot - INFO -    Profit: 0.90%
+2025-11-29 13:16:55,645 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:16:55,646 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:16:55,646 - src.bot - INFO -    Gas Price: 0.05 Gwei
+2025-11-29 13:16:55,647 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:55,804 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-29 13:16:55,810 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:16:55,811 - src.bot - INFO -    Profit: 2.32%
+2025-11-29 13:16:55,812 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:16:55,812 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:16:55,813 - src.bot - INFO -    Gas Price: 0.05 Gwei
+2025-11-29 13:16:55,814 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:55,815 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.32% profit
+2025-11-29 13:16:55,981 - src.bot - INFO - ARBITRAGE OPPORTUNITY #7
+2025-11-29 13:16:55,982 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:16:55,982 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:16:55,983 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:16:55,983 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:16:55,983 - src.bot - INFO -    Gas Price: 0.05 Gwei
+2025-11-29 13:16:55,983 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:56,140 - src.bot - INFO - ARBITRAGE OPPORTUNITY #8
+2025-11-29 13:16:56,141 - src.bot - INFO -    Pair: LINK/UNI
+2025-11-29 13:16:56,141 - src.bot - INFO -    Profit: 68391.71%
+2025-11-29 13:16:56,142 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:16:56,142 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:16:56,142 - src.bot - INFO -    Gas Price: 0.05 Gwei
+2025-11-29 13:16:56,143 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:16:56,143 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 68391.71% profit
+2025-11-29 13:16:59,993 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-11-29 13:16:59,993 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-11-29 13:33:22,041 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 13:33:22,042 - __main__ - INFO - Will run for 300 seconds with 30s intervals
+2025-11-29 13:33:23,010 - src.web3_provider - INFO - Connected to mainnet at block 23904345
+2025-11-29 13:33:23,010 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 13:33:23,010 - src.bot - INFO - Scanning 9 token pairs every 30s
+2025-11-29 13:33:24,171 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:33:24,172 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:33:24,933 - src.arbitrage_detector - INFO - Arbitrage found: 2.32%
+2025-11-29 13:33:24,934 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:33:25,289 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:33:25,290 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:33:26,390 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:33:26,727 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:33:26,881 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-29 13:33:26,882 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:33:26,883 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:33:26,883 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:33:26,884 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:33:26,884 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:33:26,885 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:33:27,046 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-29 13:33:27,047 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:33:27,047 - src.bot - INFO -    Profit: 2.32%
+2025-11-29 13:33:27,048 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:33:27,048 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:33:27,049 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:33:27,049 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:33:27,050 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.32% profit
+2025-11-29 13:33:27,206 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-29 13:33:27,207 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:33:27,207 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:33:27,207 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:33:27,207 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:33:27,207 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:33:27,207 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:33:57,569 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:33:57,569 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:33:58,643 - src.arbitrage_detector - INFO - Arbitrage found: 2.32%
+2025-11-29 13:33:58,645 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:33:59,012 - src.arbitrage_detector - INFO - Arbitrage found: 0.41%
+2025-11-29 13:33:59,012 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:34:00,066 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:34:00,463 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:34:00,640 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-29 13:34:00,641 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:34:00,641 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:34:00,641 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:34:00,642 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:34:00,642 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:34:00,642 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:34:00,815 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-29 13:34:00,815 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:34:00,816 - src.bot - INFO -    Profit: 2.32%
+2025-11-29 13:34:00,816 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:34:00,816 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:34:00,817 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:34:00,817 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:34:00,817 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.32% profit
+2025-11-29 13:34:00,975 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-29 13:34:00,975 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:34:00,976 - src.bot - INFO -    Profit: 0.41%
+2025-11-29 13:34:00,976 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:34:00,976 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:34:00,977 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:34:00,977 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:34:12,566 - src.bot - INFO - Arbitrage bot stopped. Found 6 opportunities total
+2025-11-29 13:34:12,567 - src.bot - INFO - Arbitrage bot stopped. Found 6 opportunities total
+2025-11-29 13:46:20,552 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-29 13:46:20,552 - __main__ - INFO - Will run for 300 seconds with 10s intervals
+2025-11-29 13:46:21,538 - src.web3_provider - INFO - Connected to mainnet at block 23904410
+2025-11-29 13:46:21,538 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-29 13:46:21,539 - src.bot - INFO - Scanning 9 token pairs every 10s
+2025-11-29 13:46:22,706 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:46:22,707 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:46:23,465 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:46:23,465 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:46:23,861 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:46:23,862 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:46:24,984 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:46:25,365 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:46:25,524 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-29 13:46:25,525 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:46:25,525 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:46:25,525 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:46:25,526 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:25,526 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:25,526 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:25,693 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-29 13:46:25,694 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:46:25,694 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:46:25,694 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:46:25,695 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:46:25,695 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:25,696 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:25,696 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:46:25,856 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-29 13:46:25,856 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:46:25,857 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:46:25,857 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:46:25,858 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:25,858 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:25,858 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:36,354 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:46:36,355 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:46:37,212 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:46:37,213 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:46:37,613 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:46:37,613 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:46:38,813 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:46:39,269 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:46:39,444 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-29 13:46:39,444 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:46:39,444 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:46:39,445 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:46:39,445 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:39,445 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:39,445 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:39,621 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-29 13:46:39,621 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:46:39,621 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:46:39,621 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:46:39,622 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:46:39,622 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:39,622 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:39,622 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:46:39,793 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-29 13:46:39,793 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:46:39,794 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:46:39,794 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:46:39,794 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:39,795 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:39,795 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:50,205 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:46:50,206 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:46:51,017 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:46:51,019 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:46:51,444 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:46:51,445 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:46:52,676 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:46:53,071 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:46:53,235 - src.bot - INFO - ARBITRAGE OPPORTUNITY #7
+2025-11-29 13:46:53,236 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:46:53,237 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:46:53,237 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:46:53,238 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:53,238 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:53,239 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:53,399 - src.bot - INFO - ARBITRAGE OPPORTUNITY #8
+2025-11-29 13:46:53,400 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:46:53,400 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:46:53,401 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:46:53,401 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:46:53,402 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:53,402 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:46:53,403 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:46:53,575 - src.bot - INFO - ARBITRAGE OPPORTUNITY #9
+2025-11-29 13:46:53,576 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:46:53,577 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:46:53,578 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:46:53,578 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:46:53,579 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:46:53,580 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:03,995 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:47:03,996 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:47:04,844 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:47:04,845 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:47:05,235 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:47:05,236 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:47:06,504 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:47:06,895 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:47:07,059 - src.bot - INFO - ARBITRAGE OPPORTUNITY #10
+2025-11-29 13:47:07,060 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:47:07,060 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:47:07,061 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:47:07,061 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:07,062 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:07,062 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:07,226 - src.bot - INFO - ARBITRAGE OPPORTUNITY #11
+2025-11-29 13:47:07,227 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:47:07,227 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:47:07,228 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:47:07,228 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:47:07,229 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:07,229 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:07,230 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:47:07,395 - src.bot - INFO - ARBITRAGE OPPORTUNITY #12
+2025-11-29 13:47:07,396 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:47:07,396 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:47:07,397 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:47:07,397 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:07,397 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:07,398 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:17,798 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:47:17,798 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:47:18,628 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:47:18,629 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:47:19,057 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:47:19,058 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:47:20,297 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:47:20,676 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:47:20,838 - src.bot - INFO - ARBITRAGE OPPORTUNITY #13
+2025-11-29 13:47:20,838 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:47:20,839 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:47:20,840 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:47:20,840 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:20,841 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:20,841 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:21,001 - src.bot - INFO - ARBITRAGE OPPORTUNITY #14
+2025-11-29 13:47:21,002 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:47:21,003 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:47:21,003 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:47:21,003 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:47:21,004 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:21,004 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:21,004 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:47:21,161 - src.bot - INFO - ARBITRAGE OPPORTUNITY #15
+2025-11-29 13:47:21,161 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:47:21,162 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:47:21,162 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:47:21,163 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:21,163 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:21,163 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:31,575 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:47:31,575 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:47:32,376 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:47:32,377 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:47:32,782 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:47:32,783 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:47:34,154 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:47:34,540 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:47:34,706 - src.bot - INFO - ARBITRAGE OPPORTUNITY #16
+2025-11-29 13:47:34,707 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:47:34,707 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:47:34,708 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:47:34,709 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:34,709 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:34,710 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:34,878 - src.bot - INFO - ARBITRAGE OPPORTUNITY #17
+2025-11-29 13:47:34,879 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:47:34,879 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:47:34,880 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:47:34,881 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:47:34,881 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:34,881 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:34,882 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:47:35,032 - src.bot - INFO - ARBITRAGE OPPORTUNITY #18
+2025-11-29 13:47:35,033 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:47:35,033 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:47:35,034 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:47:35,035 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:35,035 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:35,035 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:45,463 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:47:45,464 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:47:46,368 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:47:46,369 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:47:46,841 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:47:46,841 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:47:48,288 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:47:48,774 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:47:48,984 - src.bot - INFO - ARBITRAGE OPPORTUNITY #19
+2025-11-29 13:47:48,984 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:47:48,984 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:47:48,985 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:47:48,985 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:48,986 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:48,986 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:49,187 - src.bot - INFO - ARBITRAGE OPPORTUNITY #20
+2025-11-29 13:47:49,188 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:47:49,189 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:47:49,189 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:47:49,190 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:47:49,191 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:49,191 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:49,192 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:47:49,396 - src.bot - INFO - ARBITRAGE OPPORTUNITY #21
+2025-11-29 13:47:49,397 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:47:49,397 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:47:49,398 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:47:49,398 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:47:49,399 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:47:49,399 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:47:59,863 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:47:59,866 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:48:00,840 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:48:00,841 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:48:01,861 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:48:01,863 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:48:03,387 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:48:03,851 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:48:04,055 - src.bot - INFO - ARBITRAGE OPPORTUNITY #22
+2025-11-29 13:48:04,056 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:48:04,056 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:48:04,057 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:48:04,057 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:04,058 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:04,059 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:04,260 - src.bot - INFO - ARBITRAGE OPPORTUNITY #23
+2025-11-29 13:48:04,260 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:48:04,261 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:48:04,261 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:48:04,261 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:48:04,262 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:04,262 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:04,263 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:48:04,471 - src.bot - INFO - ARBITRAGE OPPORTUNITY #24
+2025-11-29 13:48:04,472 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:48:04,472 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:48:04,473 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:48:04,474 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:04,474 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:04,475 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:14,882 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:48:14,882 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:48:15,646 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:48:15,646 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:48:16,019 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:48:16,019 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:48:17,314 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:48:17,741 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:48:17,904 - src.bot - INFO - ARBITRAGE OPPORTUNITY #25
+2025-11-29 13:48:17,905 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:48:17,905 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:48:17,906 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:48:17,907 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:17,907 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:17,908 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:18,062 - src.bot - INFO - ARBITRAGE OPPORTUNITY #26
+2025-11-29 13:48:18,063 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:48:18,063 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:48:18,064 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:48:18,064 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:48:18,065 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:18,065 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:18,066 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:48:18,228 - src.bot - INFO - ARBITRAGE OPPORTUNITY #27
+2025-11-29 13:48:18,229 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:48:18,230 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:48:18,230 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:48:18,230 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:18,231 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:18,232 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:28,620 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:48:28,620 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:48:29,350 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:48:29,352 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:48:29,762 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:48:29,763 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:48:31,069 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:48:31,457 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:48:31,615 - src.bot - INFO - ARBITRAGE OPPORTUNITY #28
+2025-11-29 13:48:31,616 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:48:31,616 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:48:31,616 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:48:31,617 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:31,617 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:31,617 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:31,776 - src.bot - INFO - ARBITRAGE OPPORTUNITY #29
+2025-11-29 13:48:31,778 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:48:31,778 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:48:31,779 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:48:31,779 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:48:31,780 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:31,780 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:31,781 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:48:31,932 - src.bot - INFO - ARBITRAGE OPPORTUNITY #30
+2025-11-29 13:48:31,933 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:48:31,933 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:48:31,933 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:48:31,934 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:31,934 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:31,935 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:42,321 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:48:42,321 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:48:43,138 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:48:43,138 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:48:43,550 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:48:43,551 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:48:44,797 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:48:45,178 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:48:45,327 - src.bot - INFO - ARBITRAGE OPPORTUNITY #31
+2025-11-29 13:48:45,327 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:48:45,328 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:48:45,328 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:48:45,328 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:45,329 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:45,329 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:45,492 - src.bot - INFO - ARBITRAGE OPPORTUNITY #32
+2025-11-29 13:48:45,492 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:48:45,493 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:48:45,493 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:48:45,494 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:48:45,494 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:45,495 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:45,495 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:48:45,663 - src.bot - INFO - ARBITRAGE OPPORTUNITY #33
+2025-11-29 13:48:45,664 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:48:45,664 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:48:45,664 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:48:45,665 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:45,665 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:45,666 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:56,066 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:48:56,067 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:48:56,866 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:48:56,867 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:48:57,284 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:48:57,285 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:48:58,539 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:48:58,969 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:48:59,138 - src.bot - INFO - ARBITRAGE OPPORTUNITY #34
+2025-11-29 13:48:59,139 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:48:59,139 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:48:59,140 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:48:59,141 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:59,141 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:59,142 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:59,295 - src.bot - INFO - ARBITRAGE OPPORTUNITY #35
+2025-11-29 13:48:59,296 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:48:59,296 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:48:59,297 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:48:59,297 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:48:59,298 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:59,298 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:48:59,299 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:48:59,458 - src.bot - INFO - ARBITRAGE OPPORTUNITY #36
+2025-11-29 13:48:59,459 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:48:59,459 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:48:59,459 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:48:59,461 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:48:59,461 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:48:59,462 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:09,827 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:49:09,828 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:49:10,647 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:49:10,648 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:49:11,058 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:49:11,059 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:49:12,387 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:49:12,783 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:49:12,965 - src.bot - INFO - ARBITRAGE OPPORTUNITY #37
+2025-11-29 13:49:12,966 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:49:12,967 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:49:12,967 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:49:12,968 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:12,969 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:12,970 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:13,128 - src.bot - INFO - ARBITRAGE OPPORTUNITY #38
+2025-11-29 13:49:13,129 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:49:13,130 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:49:13,130 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:49:13,131 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:49:13,132 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:13,132 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:13,133 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:49:13,288 - src.bot - INFO - ARBITRAGE OPPORTUNITY #39
+2025-11-29 13:49:13,289 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:49:13,290 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:49:13,291 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:49:13,292 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:13,292 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:13,293 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:23,678 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:49:23,681 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:49:24,485 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:49:24,485 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:49:24,926 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:49:24,926 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:49:26,244 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:49:26,687 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:49:26,861 - src.bot - INFO - ARBITRAGE OPPORTUNITY #40
+2025-11-29 13:49:26,863 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:49:26,864 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:49:26,865 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:49:26,866 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:26,866 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:26,868 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:27,044 - src.bot - INFO - ARBITRAGE OPPORTUNITY #41
+2025-11-29 13:49:27,045 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:49:27,045 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:49:27,046 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:49:27,046 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:49:27,046 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:27,047 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:27,047 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:49:27,204 - src.bot - INFO - ARBITRAGE OPPORTUNITY #42
+2025-11-29 13:49:27,205 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:49:27,206 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:49:27,206 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:49:27,207 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:27,207 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:27,208 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:37,611 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:49:37,612 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:49:38,414 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:49:38,414 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:49:38,811 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:49:38,812 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:49:40,103 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:49:40,491 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:49:40,658 - src.bot - INFO - ARBITRAGE OPPORTUNITY #43
+2025-11-29 13:49:40,659 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:49:40,660 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:49:40,660 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:49:40,661 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:40,661 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:40,662 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:40,820 - src.bot - INFO - ARBITRAGE OPPORTUNITY #44
+2025-11-29 13:49:40,821 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:49:40,821 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:49:40,821 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:49:40,821 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:49:40,822 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:40,822 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:40,823 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:49:40,983 - src.bot - INFO - ARBITRAGE OPPORTUNITY #45
+2025-11-29 13:49:40,983 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:49:40,983 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:49:40,984 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:49:40,985 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:40,985 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:40,985 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:51,393 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:49:51,394 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:49:52,220 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:49:52,221 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:49:52,631 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:49:52,632 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:49:53,935 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:49:54,338 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:49:54,510 - src.bot - INFO - ARBITRAGE OPPORTUNITY #46
+2025-11-29 13:49:54,511 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:49:54,511 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:49:54,512 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:49:54,512 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:54,512 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:54,513 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:54,674 - src.bot - INFO - ARBITRAGE OPPORTUNITY #47
+2025-11-29 13:49:54,675 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:49:54,675 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:49:54,675 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:49:54,676 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:49:54,676 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:54,677 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:49:54,677 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:49:54,841 - src.bot - INFO - ARBITRAGE OPPORTUNITY #48
+2025-11-29 13:49:54,841 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:49:54,842 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:49:54,842 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:49:54,843 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:49:54,844 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:49:54,844 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:05,209 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:50:05,209 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:50:06,067 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:50:06,069 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:50:06,499 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:50:06,500 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:50:07,793 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:50:08,206 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:50:08,387 - src.bot - INFO - ARBITRAGE OPPORTUNITY #49
+2025-11-29 13:50:08,388 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:50:08,388 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:50:08,389 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:50:08,390 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:08,390 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:08,390 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:08,564 - src.bot - INFO - ARBITRAGE OPPORTUNITY #50
+2025-11-29 13:50:08,564 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:50:08,565 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:50:08,565 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:50:08,566 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:50:08,567 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:08,567 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:08,568 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:50:08,734 - src.bot - INFO - ARBITRAGE OPPORTUNITY #51
+2025-11-29 13:50:08,734 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:50:08,735 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:50:08,735 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:50:08,736 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:08,736 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:08,737 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:19,161 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:50:19,162 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:50:19,984 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:50:19,984 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:50:20,401 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:50:20,402 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:50:21,742 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:50:22,173 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:50:22,356 - src.bot - INFO - ARBITRAGE OPPORTUNITY #52
+2025-11-29 13:50:22,357 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:50:22,358 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:50:22,358 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:50:22,359 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:22,359 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:22,359 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:22,545 - src.bot - INFO - ARBITRAGE OPPORTUNITY #53
+2025-11-29 13:50:22,546 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:50:22,546 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:50:22,547 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:50:22,547 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:50:22,548 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:22,549 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:22,549 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:50:22,729 - src.bot - INFO - ARBITRAGE OPPORTUNITY #54
+2025-11-29 13:50:22,730 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:50:22,730 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:50:22,731 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:50:22,731 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:22,732 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:22,733 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:33,095 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:50:33,096 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:50:33,811 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-29 13:50:33,812 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-29 13:50:34,170 - src.arbitrage_detector - INFO - Arbitrage found: 0.52%
+2025-11-29 13:50:34,170 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-29 13:50:35,324 - src.arbitrage_detector - WARNING - Rejecting unrealistic profit: 8110.78% for 
+2025-11-29 13:50:35,675 - src.scanner - INFO - Found 3 arbitrage opportunities
+2025-11-29 13:50:35,831 - src.bot - INFO - ARBITRAGE OPPORTUNITY #55
+2025-11-29 13:50:35,832 - src.bot - INFO -    Pair: WETH/WBTC
+2025-11-29 13:50:35,832 - src.bot - INFO -    Profit: 0.92%
+2025-11-29 13:50:35,834 - src.bot - INFO -    Buy on: pancakeswap
+2025-11-29 13:50:35,834 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:35,835 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:35,835 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:35,991 - src.bot - INFO - ARBITRAGE OPPORTUNITY #56
+2025-11-29 13:50:35,992 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-29 13:50:35,992 - src.bot - INFO -    Profit: 2.28%
+2025-11-29 13:50:35,993 - src.bot - INFO -    Buy on: sushiswap
+2025-11-29 13:50:35,993 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-29 13:50:35,994 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:35,994 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:35,995 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-29 13:50:36,146 - src.bot - INFO - ARBITRAGE OPPORTUNITY #57
+2025-11-29 13:50:36,146 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-29 13:50:36,146 - src.bot - INFO -    Profit: 0.52%
+2025-11-29 13:50:36,147 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-29 13:50:36,147 - src.bot - INFO -    Sell on: sushiswap
+2025-11-29 13:50:36,147 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-29 13:50:36,148 - src.bot - INFO - --------------------------------------------------
+2025-11-29 13:50:46,635 - src.arbitrage_detector - INFO - Arbitrage found: 0.92%
+2025-11-29 13:50:46,635 - src.arbitrage_detector - INFO - Buy on pancakeswap, Sell on sushiswap
+2025-11-29 13:50:47,221 - src.bot - INFO - Arbitrage bot stopped. Found 57 opportunities total
+2025-11-29 13:50:47,222 - src.bot - INFO - Arbitrage bot stopped. Found 57 opportunities total
+2025-11-30 14:32:32,240 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-11-30 14:32:32,242 - __main__ - INFO - Will run for 300 seconds with 30s intervals
+2025-11-30 14:32:33,398 - src.web3_provider - INFO - Connected to mainnet at block 23911798
+2025-11-30 14:32:33,399 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-11-30 14:32:33,399 - src.bot - INFO - Scanning 9 token pairs every 30s
+2025-11-30 14:32:34,615 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x2260:
+2025-11-30 14:32:34,625 - src.price_fetcher - INFO -    uniswap_v2: 3303312 (→ 0.000000 tokens)
+2025-11-30 14:32:34,625 - src.price_fetcher - INFO -    sushiswap: 3304149 (→ 0.000000 tokens)
+2025-11-30 14:32:35,006 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x5149:
+2025-11-30 14:32:35,007 - src.price_fetcher - INFO -    uniswap_v2: 228571905988081907889 (→ 228.571906 tokens)
+2025-11-30 14:32:35,007 - src.price_fetcher - INFO -    sushiswap: 228495229197823569233 (→ 228.495229 tokens)
+2025-11-30 14:32:35,395 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x1f98:
+2025-11-30 14:32:35,396 - src.price_fetcher - INFO -    uniswap_v2: 488112604127566810009 (→ 488.112604 tokens)
+2025-11-30 14:32:35,396 - src.price_fetcher - INFO -    sushiswap: 477246484769166282169 (→ 477.246485 tokens)
+2025-11-30 14:32:35,397 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-30 14:32:35,397 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-30 14:32:35,754 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x7Fc6:
+2025-11-30 14:32:35,755 - src.price_fetcher - INFO -    uniswap_v2: 15897760057927919847 (→ 15.897760 tokens)
+2025-11-30 14:32:35,755 - src.price_fetcher - INFO -    sushiswap: 15975323243070700557 (→ 15.975323 tokens)
+2025-11-30 14:32:35,755 - src.arbitrage_detector - INFO - Arbitrage found: 0.49%
+2025-11-30 14:32:35,756 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-30 14:32:36,120 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0xD533:
+2025-11-30 14:32:36,121 - src.price_fetcher - INFO -    uniswap_v2: 6978456987217261826453 (→ 6978.456987 tokens)
+2025-11-30 14:32:36,122 - src.price_fetcher - INFO -    sushiswap: 6966439539745755197124 (→ 6966.439540 tokens)
+2025-11-30 14:32:36,818 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0x5149->0x1f98:
+2025-11-30 14:32:36,818 - src.price_fetcher - INFO -    uniswap_v2: 20764226958144790377 (→ 20.764227 tokens)
+2025-11-30 14:32:36,818 - src.price_fetcher - INFO -    sushiswap: 254155220394955641 (→ 0.254155 tokens)
+2025-11-30 14:32:36,819 - src.arbitrage_detector - WARNING - Rejecting unrealistic price ratio: 81.70 for 
+2025-11-30 14:32:37,190 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-30 14:32:37,349 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-11-30 14:32:37,350 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-30 14:32:37,351 - src.bot - INFO -    Profit: 2.28%
+2025-11-30 14:32:37,352 - src.bot - INFO -    Buy on: sushiswap
+2025-11-30 14:32:37,352 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-30 14:32:37,352 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:32:37,353 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:32:37,353 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-30 14:32:37,522 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-11-30 14:32:37,522 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-30 14:32:37,523 - src.bot - INFO -    Profit: 0.49%
+2025-11-30 14:32:37,523 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-30 14:32:37,523 - src.bot - INFO -    Sell on: sushiswap
+2025-11-30 14:32:37,524 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:32:37,524 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:33:07,896 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x2260:
+2025-11-30 14:33:07,897 - src.price_fetcher - INFO -    uniswap_v2: 3303660 (→ 0.000000 tokens)
+2025-11-30 14:33:07,897 - src.price_fetcher - INFO -    sushiswap: 3304497 (→ 0.000000 tokens)
+2025-11-30 14:33:08,277 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x5149:
+2025-11-30 14:33:08,277 - src.price_fetcher - INFO -    uniswap_v2: 228571905988081907889 (→ 228.571906 tokens)
+2025-11-30 14:33:08,278 - src.price_fetcher - INFO -    sushiswap: 228495229197823569233 (→ 228.495229 tokens)
+2025-11-30 14:33:08,628 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x1f98:
+2025-11-30 14:33:08,629 - src.price_fetcher - INFO -    uniswap_v2: 488112604127566810009 (→ 488.112604 tokens)
+2025-11-30 14:33:08,629 - src.price_fetcher - INFO -    sushiswap: 477246484769166282169 (→ 477.246485 tokens)
+2025-11-30 14:33:08,629 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-30 14:33:08,629 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-30 14:33:09,002 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x7Fc6:
+2025-11-30 14:33:09,003 - src.price_fetcher - INFO -    uniswap_v2: 15897760057927919847 (→ 15.897760 tokens)
+2025-11-30 14:33:09,004 - src.price_fetcher - INFO -    sushiswap: 15975323243070700557 (→ 15.975323 tokens)
+2025-11-30 14:33:09,005 - src.arbitrage_detector - INFO - Arbitrage found: 0.49%
+2025-11-30 14:33:09,005 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-30 14:33:09,418 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0xD533:
+2025-11-30 14:33:09,419 - src.price_fetcher - INFO -    uniswap_v2: 6978456987217261826453 (→ 6978.456987 tokens)
+2025-11-30 14:33:09,419 - src.price_fetcher - INFO -    sushiswap: 6966439539745755197124 (→ 6966.439540 tokens)
+2025-11-30 14:33:10,180 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0x5149->0x1f98:
+2025-11-30 14:33:10,180 - src.price_fetcher - INFO -    uniswap_v2: 20764226958144790377 (→ 20.764227 tokens)
+2025-11-30 14:33:10,181 - src.price_fetcher - INFO -    sushiswap: 254155220394955641 (→ 0.254155 tokens)
+2025-11-30 14:33:10,181 - src.arbitrage_detector - WARNING - Rejecting unrealistic price ratio: 81.70 for 
+2025-11-30 14:33:10,558 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-30 14:33:10,729 - src.bot - INFO - ARBITRAGE OPPORTUNITY #3
+2025-11-30 14:33:10,730 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-30 14:33:10,731 - src.bot - INFO -    Profit: 2.28%
+2025-11-30 14:33:10,732 - src.bot - INFO -    Buy on: sushiswap
+2025-11-30 14:33:10,733 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-30 14:33:10,733 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:33:10,734 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:33:10,734 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-30 14:33:10,911 - src.bot - INFO - ARBITRAGE OPPORTUNITY #4
+2025-11-30 14:33:10,912 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-30 14:33:10,913 - src.bot - INFO -    Profit: 0.49%
+2025-11-30 14:33:10,914 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-30 14:33:10,915 - src.bot - INFO -    Sell on: sushiswap
+2025-11-30 14:33:10,916 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:33:10,916 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:33:41,314 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x2260:
+2025-11-30 14:33:41,315 - src.price_fetcher - INFO -    uniswap_v2: 3303660 (→ 0.000000 tokens)
+2025-11-30 14:33:41,315 - src.price_fetcher - INFO -    sushiswap: 3304497 (→ 0.000000 tokens)
+2025-11-30 14:33:41,677 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x5149:
+2025-11-30 14:33:41,678 - src.price_fetcher - INFO -    uniswap_v2: 228571905988081907889 (→ 228.571906 tokens)
+2025-11-30 14:33:41,678 - src.price_fetcher - INFO -    sushiswap: 228495229197823569233 (→ 228.495229 tokens)
+2025-11-30 14:33:42,048 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x1f98:
+2025-11-30 14:33:42,049 - src.price_fetcher - INFO -    uniswap_v2: 488112604127566810009 (→ 488.112604 tokens)
+2025-11-30 14:33:42,049 - src.price_fetcher - INFO -    sushiswap: 477246484769166282169 (→ 477.246485 tokens)
+2025-11-30 14:33:42,050 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-30 14:33:42,051 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-30 14:33:42,410 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x7Fc6:
+2025-11-30 14:33:42,411 - src.price_fetcher - INFO -    uniswap_v2: 15897760057927919847 (→ 15.897760 tokens)
+2025-11-30 14:33:42,412 - src.price_fetcher - INFO -    sushiswap: 15975323243070700557 (→ 15.975323 tokens)
+2025-11-30 14:33:42,413 - src.arbitrage_detector - INFO - Arbitrage found: 0.49%
+2025-11-30 14:33:42,413 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-30 14:33:42,771 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0xD533:
+2025-11-30 14:33:42,772 - src.price_fetcher - INFO -    uniswap_v2: 6978456987217261826453 (→ 6978.456987 tokens)
+2025-11-30 14:33:42,773 - src.price_fetcher - INFO -    sushiswap: 6966439539745755197124 (→ 6966.439540 tokens)
+2025-11-30 14:33:43,546 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0x5149->0x1f98:
+2025-11-30 14:33:43,547 - src.price_fetcher - INFO -    uniswap_v2: 20764226958144790377 (→ 20.764227 tokens)
+2025-11-30 14:33:43,548 - src.price_fetcher - INFO -    sushiswap: 254155220394955641 (→ 0.254155 tokens)
+2025-11-30 14:33:43,548 - src.arbitrage_detector - WARNING - Rejecting unrealistic price ratio: 81.70 for 
+2025-11-30 14:33:43,956 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-30 14:33:44,114 - src.bot - INFO - ARBITRAGE OPPORTUNITY #5
+2025-11-30 14:33:44,114 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-30 14:33:44,115 - src.bot - INFO -    Profit: 2.28%
+2025-11-30 14:33:44,116 - src.bot - INFO -    Buy on: sushiswap
+2025-11-30 14:33:44,117 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-30 14:33:44,117 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:33:44,118 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:33:44,118 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-30 14:33:44,286 - src.bot - INFO - ARBITRAGE OPPORTUNITY #6
+2025-11-30 14:33:44,287 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-30 14:33:44,287 - src.bot - INFO -    Profit: 0.49%
+2025-11-30 14:33:44,288 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-30 14:33:44,289 - src.bot - INFO -    Sell on: sushiswap
+2025-11-30 14:33:44,289 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:33:44,290 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:34:14,670 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x2260:
+2025-11-30 14:34:14,671 - src.price_fetcher - INFO -    uniswap_v2: 3303660 (→ 0.000000 tokens)
+2025-11-30 14:34:14,672 - src.price_fetcher - INFO -    sushiswap: 3304497 (→ 0.000000 tokens)
+2025-11-30 14:34:15,114 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x5149:
+2025-11-30 14:34:15,115 - src.price_fetcher - INFO -    uniswap_v2: 228571905988081907889 (→ 228.571906 tokens)
+2025-11-30 14:34:15,115 - src.price_fetcher - INFO -    sushiswap: 228495229197823569233 (→ 228.495229 tokens)
+2025-11-30 14:34:15,491 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x1f98:
+2025-11-30 14:34:15,491 - src.price_fetcher - INFO -    uniswap_v2: 488112604127566810009 (→ 488.112604 tokens)
+2025-11-30 14:34:15,492 - src.price_fetcher - INFO -    sushiswap: 477246484769166282169 (→ 477.246485 tokens)
+2025-11-30 14:34:15,492 - src.arbitrage_detector - INFO - Arbitrage found: 2.28%
+2025-11-30 14:34:15,493 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-11-30 14:34:15,858 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x7Fc6:
+2025-11-30 14:34:15,860 - src.price_fetcher - INFO -    uniswap_v2: 15897760057927919847 (→ 15.897760 tokens)
+2025-11-30 14:34:15,861 - src.price_fetcher - INFO -    sushiswap: 15975323243070700557 (→ 15.975323 tokens)
+2025-11-30 14:34:15,862 - src.arbitrage_detector - INFO - Arbitrage found: 0.49%
+2025-11-30 14:34:15,862 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-11-30 14:34:16,222 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0xD533:
+2025-11-30 14:34:16,223 - src.price_fetcher - INFO -    uniswap_v2: 6978456987217261826453 (→ 6978.456987 tokens)
+2025-11-30 14:34:16,223 - src.price_fetcher - INFO -    sushiswap: 6966439539745755197124 (→ 6966.439540 tokens)
+2025-11-30 14:34:16,990 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0x5149->0x1f98:
+2025-11-30 14:34:16,991 - src.price_fetcher - INFO -    uniswap_v2: 20764226958144790377 (→ 20.764227 tokens)
+2025-11-30 14:34:16,991 - src.price_fetcher - INFO -    sushiswap: 254155220394955641 (→ 0.254155 tokens)
+2025-11-30 14:34:16,992 - src.arbitrage_detector - WARNING - Rejecting unrealistic price ratio: 81.70 for 
+2025-11-30 14:34:17,345 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-11-30 14:34:17,506 - src.bot - INFO - ARBITRAGE OPPORTUNITY #7
+2025-11-30 14:34:17,507 - src.bot - INFO -    Pair: WETH/UNI
+2025-11-30 14:34:17,507 - src.bot - INFO -    Profit: 2.28%
+2025-11-30 14:34:17,508 - src.bot - INFO -    Buy on: sushiswap
+2025-11-30 14:34:17,508 - src.bot - INFO -    Sell on: uniswap_v2
+2025-11-30 14:34:17,508 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:34:17,509 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:34:17,510 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.28% profit
+2025-11-30 14:34:17,665 - src.bot - INFO - ARBITRAGE OPPORTUNITY #8
+2025-11-30 14:34:17,666 - src.bot - INFO -    Pair: WETH/AAVE
+2025-11-30 14:34:17,667 - src.bot - INFO -    Profit: 0.49%
+2025-11-30 14:34:17,668 - src.bot - INFO -    Buy on: uniswap_v2
+2025-11-30 14:34:17,669 - src.bot - INFO -    Sell on: sushiswap
+2025-11-30 14:34:17,670 - src.bot - INFO -    Gas Price: 0.04 Gwei
+2025-11-30 14:34:17,670 - src.bot - INFO - --------------------------------------------------
+2025-11-30 14:34:31,589 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-11-30 14:34:31,589 - src.bot - INFO - Arbitrage bot stopped. Found 8 opportunities total
+2025-12-02 17:19:19,826 - __main__ - INFO - Starting Arbitrage Bot on mainnet
+2025-12-02 17:19:19,827 - __main__ - INFO - Will run for 300 seconds with 30s intervals
+2025-12-02 17:19:20,735 - src.web3_provider - INFO - Connected to mainnet at block 23926924
+2025-12-02 17:19:20,735 - src.bot - INFO - Arbitrage bot started on mainnet
+2025-12-02 17:19:20,735 - src.bot - INFO - Scanning 9 token pairs every 30s
+2025-12-02 17:19:21,744 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x2260:
+2025-12-02 17:19:21,744 - src.price_fetcher - INFO -    uniswap_v2: 3303539 (→ 0.000000 tokens)
+2025-12-02 17:19:21,744 - src.price_fetcher - INFO -    sushiswap: 3304003 (→ 0.000000 tokens)
+2025-12-02 17:19:22,111 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x5149:
+2025-12-02 17:19:22,111 - src.price_fetcher - INFO -    uniswap_v2: 223972128032225282938 (→ 223.972128 tokens)
+2025-12-02 17:19:22,111 - src.price_fetcher - INFO -    sushiswap: 223897837346415227604 (→ 223.897837 tokens)
+2025-12-02 17:19:22,474 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x1f98:
+2025-12-02 17:19:22,475 - src.price_fetcher - INFO -    uniswap_v2: 503131042157212203118 (→ 503.131042 tokens)
+2025-12-02 17:19:22,475 - src.price_fetcher - INFO -    sushiswap: 491736809894043747035 (→ 491.736810 tokens)
+2025-12-02 17:19:22,475 - src.arbitrage_detector - INFO - Arbitrage found: 2.32%
+2025-12-02 17:19:22,475 - src.arbitrage_detector - INFO - Buy on sushiswap, Sell on uniswap_v2
+2025-12-02 17:19:22,806 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0x7Fc6:
+2025-12-02 17:19:22,806 - src.price_fetcher - INFO -    uniswap_v2: 15481632373341020320 (→ 15.481632 tokens)
+2025-12-02 17:19:22,806 - src.price_fetcher - INFO -    sushiswap: 15549631912753204618 (→ 15.549632 tokens)
+2025-12-02 17:19:22,807 - src.arbitrage_detector - INFO - Arbitrage found: 0.44%
+2025-12-02 17:19:22,807 - src.arbitrage_detector - INFO - Buy on uniswap_v2, Sell on sushiswap
+2025-12-02 17:19:23,143 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0xC02a->0xD533:
+2025-12-02 17:19:23,143 - src.price_fetcher - INFO -    uniswap_v2: 7242449002873363850204 (→ 7242.449003 tokens)
+2025-12-02 17:19:23,143 - src.price_fetcher - INFO -    sushiswap: 7229583329814218370759 (→ 7229.583330 tokens)
+2025-12-02 17:19:23,831 - src.price_fetcher - INFO - 🔍 PRICE DEBUG for 0x5149->0x1f98:
+2025-12-02 17:19:23,831 - src.price_fetcher - INFO -    uniswap_v2: 21699534144784877374 (→ 21.699534 tokens)
+2025-12-02 17:19:23,831 - src.price_fetcher - INFO -    sushiswap: 254155220394955641 (→ 0.254155 tokens)
+2025-12-02 17:19:23,831 - src.arbitrage_detector - WARNING - Rejecting unrealistic price ratio: 85.38 for 
+2025-12-02 17:19:24,138 - src.scanner - INFO - Found 2 arbitrage opportunities
+2025-12-02 17:19:24,282 - src.bot - INFO - ARBITRAGE OPPORTUNITY #1
+2025-12-02 17:19:24,282 - src.bot - INFO -    Pair: WETH/UNI
+2025-12-02 17:19:24,283 - src.bot - INFO -    Profit: 2.32%
+2025-12-02 17:19:24,283 - src.bot - INFO -    Buy on: sushiswap
+2025-12-02 17:19:24,283 - src.bot - INFO -    Sell on: uniswap_v2
+2025-12-02 17:19:24,283 - src.bot - INFO -    Gas Price: 0.53 Gwei
+2025-12-02 17:19:24,283 - src.bot - INFO - --------------------------------------------------
+2025-12-02 17:19:24,283 - src.bot - INFO - WOULD EXECUTE: Buy on sushiswap, Sell on uniswap_v2 for 2.32% profit
+2025-12-02 17:19:24,434 - src.bot - INFO - ARBITRAGE OPPORTUNITY #2
+2025-12-02 17:19:24,434 - src.bot - INFO -    Pair: WETH/AAVE
+2025-12-02 17:19:24,434 - src.bot - INFO -    Profit: 0.44%
+2025-12-02 17:19:24,434 - src.bot - INFO -    Buy on: uniswap_v2
+2025-12-02 17:19:24,435 - src.bot - INFO -    Sell on: sushiswap
+2025-12-02 17:19:24,435 - src.bot - INFO -    Gas Price: 0.53 Gwei
+2025-12-02 17:19:24,435 - src.bot - INFO - --------------------------------------------------
+2025-12-02 17:19:35,056 - src.bot - INFO - Arbitrage bot stopped. Found 2 opportunities total
+2025-12-02 17:19:35,056 - src.bot - INFO - Arbitrage bot stopped. Found 2 opportunities total

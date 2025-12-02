@@ -1,0 +1,8 @@
+.env
+config/__pycache__/settings.cpython-312.pyc
+src/__pycache__/arbitrage_detector.cpython-312.pyc
+venv
+src/__pycache__/web3_provider.cpython-312.pyc
+src/__pycache__/price_fetcher.cpython-312.pyc
+src/__pycache__/bot.cpython-312.pyc
+src/__pycache__/scanner.cpython-312.pyc
